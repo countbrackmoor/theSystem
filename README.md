@@ -69,7 +69,7 @@ You are the Player and the app is the System. It issues Daily Quests, trains you
 | `ember.html` | Redirect to `./?theme=ember` |
 | `manifest.webmanifest` | App manifest (name, icons, standalone display) |
 | `sw.js` | Service worker: offline cache (`system-vX.Y`; bump it on release) |
-| `icons/` | `icon.svg` plus PNG icons (apple-touch 180, 192, 512, maskable 512) |
+| `icons/` | `icon.svg` (stat-radar + [!] alert mark) plus PNG renders: apple-touch 180, 192, 512, maskable 512. URLs are versioned `?v=N`; bump N when the art changes |
 | `CHANGELOG.md` | Dated change log |
 
 Earlier versions live in the git history (v1 `7e883b0`, v2 `1e692c0`, v3 `eef4d2c`, v4 `f8a84e6`, v5 `f18c475`).

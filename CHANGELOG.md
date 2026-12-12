@@ -6,6 +6,17 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 
 ---
 
+## 2026-12-12 — v6.1.2
+
+### Changed
+- **New app icon.** A glowing stat-radar pentagon (the PROGRESS panel's STR/AGI/VIT/INT/SEN chart) behind a notched [!] System alert panel, with a HUD grid and scanlines. It replaces the plain bracket/[!] mark. All five icon files were regenerated from the new `icons/icon.svg`: the apple-touch 180, 192, 512 and maskable 512 PNGs are opaque, with the artwork inside the maskable safe zone.
+- Icon URLs carry `?v=2` in `index.html` and the manifest, and the service worker cache is bumped to `system-v6.1.2`, so cached copies of the old icons are skipped.
+
+### Notes
+- iOS captures a home-screen icon only when the shortcut is added. To see the new icon, delete the existing shortcut and add it again from Safari.
+
+---
+
 ## 2026-12-11 — v6.1.1
 
 ### Fixed

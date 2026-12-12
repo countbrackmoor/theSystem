@@ -2,9 +2,9 @@
 // Navigations: network-first (3.5s timeout) so updates land when online; cached shell when offline.
 // Static same-origin files: cache-first. Google Fonts: stale-while-revalidate.
 // Everything else (e.g. the gorgon-api cloud sync) is not intercepted.
-const CACHE='system-v6.1';
+const CACHE='system-v6.1.2';
 // PNG icons are cached on first use (not pre-cached) so a missing file can't block install.
-const SHELL=['./','./manifest.webmanifest','./icons/icon.svg'];
+const SHELL=['./','./manifest.webmanifest','./icons/icon.svg?v=2'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));

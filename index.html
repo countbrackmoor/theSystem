@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#02060d">
 <title>THE SYSTEM</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg?v=2">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -1612,7 +1612,7 @@ function triggerPenalty(){applyPenalty(false);}
 function debugDrop(){state.nextDropDate=todayStr();checkItemDrop(todayStr());saveState();render();}
 
 // ── App (install / offline / badge) ──────────────────────────────────
-const APP_VERSION='6.1';
+const APP_VERSION='6.1.2';
 let deferredInstall=null,swReg=null,swState='—',persisted=null;
 function isStandalone(){return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true;}
 function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);}
