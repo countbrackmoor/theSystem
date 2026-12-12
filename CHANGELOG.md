@@ -6,6 +6,11 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 
 ---
 
+## 2026-12-11 — v6.1.1
+
+### Fixed
+- **App icons:** added the four PNG icons the page and manifest already pointed to (`icons/apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`), rendered from `icons/icon.svg`. Since v6.0 they were missing, so iOS used a page screenshot for the home-screen icon. If you added the app before this, remove it and add it again.
+
 ## 2026-11-19 — v6.1
 
 ### Removed
